@@ -31,9 +31,8 @@ void leertoken(const char *ruta, char *destino, size_t tam)
 	FILE *fp = fopen(ruta, "r");
 	destino[0] = '\0';
 	if (fp != NULL) {
-		if (fgets(destino, (int)tam, fp) != NULL) {
-			destino[strcspn(destino, "\r\n \t")] = '\0';
-		}
+
+		
 		fclose(fp);
 	}
 }
